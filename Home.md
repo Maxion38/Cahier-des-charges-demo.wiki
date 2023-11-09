@@ -1,7 +1,7 @@
 # Cahier des charges
 
 ## Contexte / client
-Géraldine Durant est développeuse js et python. Elle fait des prestation à la demande depuis plus de dix ans pour des petites et très petites entreprises. Elle a pour habitude de développer des sites web et garantis si voulu la maintenance de ceux-ci ainsi que leur mise en production. 
+Géraldine Durant est développeuse js et python. Elle fait des prestations à la demande depuis plus de dix ans pour des petites et très petites entreprises. Elle a pour habitude de développer des sites web et garantis si voulu la maintenance de ceux-ci ainsi que leur mise en production. 
 
 
 ## Présentation du projet 
