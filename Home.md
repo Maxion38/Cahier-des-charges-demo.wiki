@@ -19,9 +19,9 @@ Prestataire : Maxime Bongartz, étudiant à l’EPHEC en technologie de l’info
 Le programme est imaginé uniquement pour l’usage spécifique de Mme Durant.
 
 ## Demandes fonctionnelles 
-1. 	Présence d’un Dashboard :
-  -> 	Liste de tous les sites de la cliente 
-  -> 	Indicateur d’état et de performances pour chaque sites
+1. 	Présence d’un Dashboard :  
+  -> 	Liste de tous les sites de la cliente  
+  -> 	Indicateur d’état et de performances pour chaque sites  
   -> 	En cas de problème sur un site, afficher les temps de chargements des pages et identifier la source du problème : savoir si le problème vient du code ou du serveur (erreur 500)
 2. 	Interface en invite de commande :
 -> 	Permet d’investiguer un site en particulier et récupérer des informations à propos de celui-ci pour faciliter la maintenance 
