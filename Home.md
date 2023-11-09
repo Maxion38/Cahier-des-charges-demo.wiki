@@ -12,7 +12,7 @@ Mme Durant souhaite alors un programme qui permet de centraliser la surveillance
 Mme Durant souhaite optimiser son travail pour pouvoir se concentrer sur le développement web en automatisant la maintenance de ses projet et ainsi augmenter sa productivité.
 
 ## Intervenants 
-Client : Mme Durant.
+Client : Mme Durant.  
 Prestataire : Maxime Bongartz, étudiant à l’EPHEC en technologie de l’informatique.
 
 ## Utilisateurs 
@@ -22,12 +22,12 @@ Le programme est imaginé uniquement pour l’usage spécifique de Mme Durant.
 1. 	Présence d’un Dashboard :  
   -> 	Liste de tous les sites de la cliente  
   -> 	Indicateur d’état et de performances pour chaque sites  
-  -> 	En cas de problème sur un site, afficher les temps de chargements des pages et identifier la source du problème : savoir si le problème vient du code ou du serveur (erreur 500)
+  -> 	En cas de problème sur un site, afficher les temps de chargements des pages et identifier la source du problème : savoir si le problème vient du code ou du serveur (erreur 500)  
 2. 	Interface en invite de commande :
--> 	Permet d’investiguer un site en particulier et récupérer des informations à propos de celui-ci pour faciliter la maintenance 
-3. 	Système de notifications :
--> 	En cas de problème, Mme Durant pourrait recevoir une notification 
--> 	Eviter cela durant les week-ends ou la nuit
+-> 	Permet d’investiguer un site en particulier et récupérer des informations à propos de celui-ci pour faciliter la maintenance   
+3. 	Système de notifications :  
+-> 	En cas de problème, Mme Durant pourrait recevoir une notification   
+-> 	Eviter cela durant les week-ends ou la nuit  
 
 
 ## Contraintes
