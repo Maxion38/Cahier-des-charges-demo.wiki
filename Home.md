@@ -23,7 +23,7 @@ Le programme est imaginé uniquement pour l’usage spécifique de Mme Durant.
   -> 	Liste de tous les sites de la cliente  
   -> 	Indicateur d’état et de performances pour chaque sites  
   -> 	En cas de problème sur un site, afficher les temps de chargements des pages et identifier la source du problème : savoir si le problème vient du code ou du serveur (erreur 500)  
-2. 	Interface en invite de commande :
+2. 	Interface en invite de commande :  
 -> 	Permet d’investiguer un site en particulier et récupérer des informations à propos de celui-ci pour faciliter la maintenance   
 3. 	Système de notifications :  
 -> 	En cas de problème, Mme Durant pourrait recevoir une notification   
